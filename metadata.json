@@ -1,70 +1,35 @@
 {
-
   "id": "com.mycompany.micwidget",
-
   "version": "1.0.0",
-
   "name": "MicWidget",
-
   "newInstancePrefix": "MicWidget",
-
   "vendor": "MyCompany",
-
   "license": "",
-
   "eula": "",
-
   "description": "Mic Voice Input Widget",
-
   "webcomponents": [
-
     {
-
       "kind": "main",
-
       "tag": "com-mycompany-micwidget",
-
-      "url": "https://raw.githubusercontent.com/vishva-kaavian/sac-chat/main/widget.js",
-
+      "url": "https://cdn.jsdelivr.net/gh/vishva-kaavian/sac-chat@main/widget.js",
       "integrity": "sha384-ZqNiYv4VnECdhrZUtWX26QJWfoUHACZC53XVp/Gpp7Xii7XU9Pfla8QHar/+zLrt"
-
     }
-
   ],
-
   "properties": {},
-
   "methods": {
-
     "startListening": {
-
       "description": "Start mic"
-
     },
-
     "stopListening": {
-
       "description": "Stop mic"
-
     }
-
   },
-
   "events": {
-
     "onTranscript": {
-
       "description": "Fired when speech is converted to text"
-
     },
-
     "onResponse": {
-
       "description": "Fired when backend responds"
-
     }
-
   }
-
 }
- 
