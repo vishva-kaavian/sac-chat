@@ -1,17 +1,29 @@
 class MicWidget extends HTMLElement {
   constructor() {
     super();
-    this._recognition = new (window.SpeechRecognition || window.webkitSpeechRecognition)();
-    this._recognition.continuous = false;
-    this._recognition.lang = "en-US";
- 
-    this._recognition.onresult = (event) => {
-      const text = event.results[0][0].transcript;
-      this.dispatchEvent(new CustomEvent("onTranscript", { detail: { text } }));
-    };
- 
-    this.innerHTML = `<button id="micBtn">🎙 Mic</button>`;
-    this.querySelector("#micBtn").onclick = () => this._recognition.start();
+
+    const shadow = this.attachShadow({ mode: "open" });
+
+    shadow.innerHTML = `
+      <style>
+        :host {
+          display: block;
+          width: 100%;
+          height: 100%;
+        }
+        iframe {
+          width: 100%;
+          height: 100%;
+          border: none;
+        }
+      </style>
+      <iframe
+        src="https://aria-voice-service.cfapps.us10-001.hana.ondemand.com/"
+        allow="microphone; autoplay"
+        allowfullscreen
+      ></iframe>
+    `;
   }
 }
+
 customElements.define("com-mycompany-micwidget", MicWidget);
