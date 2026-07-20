@@ -1,10 +1,26 @@
 class MicWidget extends HTMLElement {
   constructor() {
     super();
+    this._shadow = this.attachShadow({ mode: "open" });
+    this._sourceUrl = "";
+  }
 
-    const shadow = this.attachShadow({ mode: "open" });
+  connectedCallback() {
+    this._render();
+  }
 
-    shadow.innerHTML = `
+  // SAC calls this setter when the "sourceUrl" property is set
+  set sourceUrl(value) {
+    this._sourceUrl = value;
+    this._render();
+  }
+
+  get sourceUrl() {
+    return this._sourceUrl;
+  }
+
+  _render() {
+    this._shadow.innerHTML = `
       <style>
         :host {
           display: block;
@@ -18,7 +34,7 @@ class MicWidget extends HTMLElement {
         }
       </style>
       <iframe
-        src="https://aria-voice-service.cfapps.us10-001.hana.ondemand.com/"
+        src="${this._sourceUrl}"
         allow="microphone; autoplay"
         allowfullscreen
       ></iframe>

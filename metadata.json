@@ -11,26 +11,24 @@
     {
       "kind": "main",
       "tag": "com-mycompany-micwidget",
-      "url": "https://cdn.jsdelivr.net/gh/vishva-kaavian/sac-chat@main/widget.js",
-      "integrity": "sha384-ZqNiYv4VnECdhrZUtWX26QJWfoUHACZC53XVp/Gpp7Xii7XU9Pfla8QHar/+zLrt",
-     "ignoreIntegrity": true
+      "url": "https://vishva-kaavian.github.io/sac-chat/widget.js",
+      "integrity": "",
+      "ignoreIntegrity": true
     }
   ],
-  "properties": {},
-  "methods": {
-    "startListening": {
-      "description": "Start mic"
-    },
-    "stopListening": {
-      "description": "Stop mic"
+  "properties": {
+    "sourceUrl": {
+      "type": "string",
+      "description": "URL of the ARIA voice service iframe",
+      "default": "https://aria-voice-service.cfapps.us10-001.hana.ondemand.com/"
     }
   },
+  "methods": {
+    "startListening": { "description": "Start mic" },
+    "stopListening": { "description": "Stop mic" }
+  },
   "events": {
-    "onTranscript": {
-      "description": "Fired when speech is converted to text"
-    },
-    "onResponse": {
-      "description": "Fired when backend responds"
-    }
+    "onTranscript": { "description": "Fired when speech is converted to text" },
+    "onResponse": { "description": "Fired when backend responds" }
   }
 }
