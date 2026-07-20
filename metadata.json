@@ -4,6 +4,8 @@
 
   "version": "1.0.0",
 
+  "name": "MicWidget",
+
   "newInstancePrefix": "MicWidget",
 
   "vendor": "MyCompany",
