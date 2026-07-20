@@ -1,0 +1,68 @@
+{
+
+  "id": "com.mycompany.micwidget",
+
+  "version": "1.0.0",
+
+  "newInstancePrefix": "MicWidget",
+
+  "vendor": "MyCompany",
+
+  "license": "",
+
+  "eula": "",
+
+  "description": "Mic Voice Input Widget",
+
+  "webcomponents": [
+
+    {
+
+      "kind": "main",
+
+      "tag": "com-mycompany-micwidget",
+
+      "url": "https://github.com/vishva-kaavian/sac-chatwidget.js",
+
+      "integrity": ""
+
+    }
+
+  ],
+
+  "properties": {},
+
+  "methods": {
+
+    "startListening": {
+
+      "description": "Start mic"
+
+    },
+
+    "stopListening": {
+
+      "description": "Stop mic"
+
+    }
+
+  },
+
+  "events": {
+
+    "onTranscript": {
+
+      "description": "Fired when speech is converted to text"
+
+    },
+
+    "onResponse": {
+
+      "description": "Fired when backend responds"
+
+    }
+
+  }
+
+}
+ 
