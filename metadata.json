@@ -1,34 +1,92 @@
 {
   "id": "com.mycompany.micwidget",
-  "version": "1.0.0",
-  "name": "MicWidget",
-  "newInstancePrefix": "MicWidget",
-  "vendor": "MyCompany",
+  "version": "3.0.0",
+  "name": "Energy balancing",
+  "newInstancePrefix": "Energy balancing intelligence",
+  "vendor": "smartsoft",
   "license": "",
   "eula": "",
-  "description": "Mic Voice Input Widget",
+
+  "description": "Voice bot for energy balancing intelligence",
+
   "webcomponents": [
+
     {
+
       "kind": "main",
+
       "tag": "com-mycompany-micwidget",
-      "url": "https://vishva-kaavian.github.io/sac-chat/widget.js",
+
+      "url": "http://localhost:3000/sac-iframe-widget.js",
+
       "integrity": "",
+
       "ignoreIntegrity": true
+
     }
+
   ],
+
   "properties": {
+
     "sourceUrl": {
+
       "type": "string",
-      "description": "URL of the ARIA voice service iframe",
-      "default": "https://aria-voice-service.cfapps.us10-001.hana.ondemand.com/"
+
+      "description": "URL of the Energy Balancing Intelligence",
+
+      "default": "http://localhost:3000/"
+
     }
+
   },
+
   "methods": {
-    "startListening": { "description": "Start mic" },
-    "stopListening": { "description": "Stop mic" }
+
+    "startListening": {
+
+      "description": "Start mic"
+
+    },
+
+    "stopListening": {
+
+      "description": "Stop mic"
+
+    },
+
+    "setUserContext": {
+
+      "description": "Receives current SAC user id and team names from the story",
+
+      "parameters": [
+
+        { "name": "userId", "type": "string" },
+
+        { "name": "teams", "type": "string[]" },
+
+        { "name": "roles", "type": "string[]" }
+
+      ]
+
+    }
+
   },
+
   "events": {
-    "onTranscript": { "description": "Fired when speech is converted to text" },
-    "onResponse": { "description": "Fired when backend responds" }
+
+    "onTranscript": {
+
+      "description": "Fired when speech is converted to text"
+
+    },
+
+    "onResponse": {
+
+      "description": "Fired when backend responds"
+
+    }
+
   }
+
 }

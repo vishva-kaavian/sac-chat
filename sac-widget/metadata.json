@@ -1,0 +1,45 @@
+{
+  "id": "com.mycompany.micwidget",
+  "version": "3.0.0",
+  "name": "Energy Balancing Intelligence",
+  "newInstancePrefix": "Energy Balancing Intelligence",
+  "vendor": "smartsoft",
+  "license": "",
+  "eula": "",
+  "description": "Voice bot for Energy Balancing Intelligence",
+  "webcomponents": [
+    {
+      "kind": "main",
+      "tag": "com-mycompany-micwidget",
+      "url": "/sac-widget.js",
+      "integrity": "",
+      "ignoreIntegrity": true
+    }
+  ],
+  "properties": {
+    "sourceUrl": {
+      "type": "string",
+      "description": "URL of the Energy Balancing Intelligence",
+      "default": "https://smartsoft-international--inc--ssi-poc-5n5uxcyv-smart-po3d51e065.cfapps.us10-001.hana.ondemand.com/"
+    }
+  },
+  "methods": {
+    "startListening": {
+      "description": "Start microphone"
+    },
+    "stopListening": {
+      "description": "Stop microphone"
+    },
+    "setUserContext": {
+      "description": "Pass SAC user information to the iframe"
+    }
+  },
+  "events": {
+    "onTranscript": {
+      "description": "Speech converted to text"
+    },
+    "onResponse": {
+      "description": "Backend returned a response"
+    }
+  }
+}
